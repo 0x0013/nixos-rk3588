@@ -14,8 +14,8 @@ in
   src = fetchFromGitHub {
     owner = "armbian";
     repo = "linux-rockchip";
-    rev = "85233a85b67928000afc2e966bab86a8c414f1b4";
-    hash = "sha256-66758y8xChgCE8TPY6GsLRMpW+J19I5yqJ/0REocSpo=";
+    rev = "a0e08036e6c71576b1039325033245bbd90b370b";
+    hash = "sha256-y9s1MDLt5XH0Nu4Q80n3XpPobiXQNsWyNPfIzG/gDKA=";
   };
 
   kernelPatches = [
